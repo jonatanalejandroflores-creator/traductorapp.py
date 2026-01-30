@@ -1,0 +1,1 @@
+# traductorapp.py
